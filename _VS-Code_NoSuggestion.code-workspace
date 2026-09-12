@@ -26,6 +26,9 @@
 
     // ✅ Disable Copilot completely
     "github.copilot.enable": false,
-    "github.copilot.inlineSuggest.enable": false
+    "github.copilot.inlineSuggest.enable": false,
+
+    // ✅ Disable MongoDB Playground confirmation popup
+    "mongodb.confirmRunAll": false
   }
 }
